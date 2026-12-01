@@ -1,5 +1,18 @@
 # Pruts Agenda Sync Digest
 
+## 2026-12-01 14:14 CET
+
+2 new, 0 updated, 0 outdated, 0 deleted.
+
+### New events
+
+- **Suggested For You: 10 Years of The Hmm** - Fri 11 Dec 2026, 19:00 - https://thehmm.nl/event/celebrating-10-years-of-the-hmm-book-launch/
+- **Algodance** - Thu 07 Jan 2027, 19:30 - Waag Futurelab, Nieuwmarkt 4, 1012CR Amsterdam - https://waag.org/en/event/algodance
+
+### Source warnings
+
+- Unavailable: Radar
+
 ## 2026-11-30 06:19 CET
 
 0 new, 0 updated, 0 outdated, 0 deleted.
