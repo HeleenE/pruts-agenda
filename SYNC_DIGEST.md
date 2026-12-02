@@ -1,5 +1,18 @@
 # Pruts Agenda Sync Digest
 
+## 2026-12-02 20:20 CET
+
+1 new, 0 updated, 2 outdated, 0 deleted.
+
+### New events
+
+- **Mesh Networking with Reticulum** - Sat 05 Dec 2026, 15:00 - TechInc (Technologia Incognita) Louwesweg 1  Amsterdam Netherlands - https://radar.squat.net/en/event/reticulum-low-countries/2026-12-05/mesh-networking-reticulum
+
+### Outdated events
+
+- **ABC Community  Bike Repair** - Tue 01 Dec 2026, 13:00 - Vrankrijk Spuistraat 216  Amsterdam Pays-Bas - https://radar.squat.net/en/event/amsterdam/vrankrijk/2026-12-01/abc-community-bike-repair
+- **Hackerspace Social Evening** - Wed 02 Dec 2026, 19:30 - Technologia Incognita Louwesweg 1 Amsterdam Netherlands - https://radar.squat.net/en/event/amsterdam/technologia-incognita/2026-12-02/hackerspace-social-evening
+
 ## 2026-12-01 14:14 CET
 
 2 new, 0 updated, 0 outdated, 0 deleted.

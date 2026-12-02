@@ -4,21 +4,7 @@
     <title>Pruts Agenda</title>
     <link>https://heleene.github.io/pruts-agenda/</link>
     <description>Upcoming hacker, maker and critical technology events.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 13:14:10 GMT</lastBuildDate>
-    <item>
-      <title>ABC Community  Bike Repair</title>
-      <link>https://radar.squat.net/en/event/amsterdam/vrankrijk/2026-12-01/abc-community-bike-repair</link>
-      <guid isPermaLink="false">pruts-agenda:e8c9f47b98a882cd9c8299b91233f6ebcdd650365968a43225418333e297df27</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
-      <description>01 Dec 2026, 13:00 - Vrankrijk Spuistraat 216  Amsterdam Pays-Bas - Radar - ABC Community bike repair event Is your bike making a weird noise? Do you just need a 15mm wrench to tighten the wheels? Or do you want to pimp your ride? ABC is hosting a community bike repair session at the Vrankrijk on the 1st and 3rd Tuesdays of the month from 13:00-18:00....</description>
-    </item>
-    <item>
-      <title>Hackerspace Social Evening</title>
-      <link>https://radar.squat.net/en/event/amsterdam/technologia-incognita/2026-12-02/hackerspace-social-evening</link>
-      <guid isPermaLink="false">pruts-agenda:bf0132f6d62d6217a0cc2565fdf008b632685688ae10d8ad51a2d4e1dfab2a6e</guid>
-      <pubDate>Wed, 02 Dec 2026 18:30:00 GMT</pubDate>
-      <description>02 Dec 2026, 19:30 - Technologia Incognita Louwesweg 1 Amsterdam Netherlands - Radar - Weekly social evening, every Wednesday from 19:30 till late, open to everyone! Non-members welcome, guests welcome, expats welcome, visiting hackers welcome, refugees welcome! Our phone number is listed at the front door. Give it a call, wait through the automated message, and...</description>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 19:20:42 GMT</lastBuildDate>
     <item>
       <title>Water quality from space</title>
       <link>https://waag.org/en/event/water-quality-space</link>
@@ -32,6 +18,13 @@
       <guid isPermaLink="false">pruts-agenda:b908272120908433a13897020c7acb0087baf5832640fc10bfc004871a2e977b</guid>
       <pubDate>Thu, 03 Dec 2026 19:00:00 GMT</pubDate>
       <description>03 Dec 2026, 20:00 - Budapest Pesthuislaan  Amsterdam Netherlands - Radar - A chaostreff in Amsterdam We meet every other Thursday. All creatures welcome. https://chaos.amsterdam/ Entrance is -in- the garden!</description>
+    </item>
+    <item>
+      <title>Mesh Networking with Reticulum</title>
+      <link>https://radar.squat.net/en/event/reticulum-low-countries/2026-12-05/mesh-networking-reticulum</link>
+      <guid isPermaLink="false">pruts-agenda:d98eda5949d8059f61331b6f9dd93ccc2f99bf67df6e47e14542be9d05bc1181</guid>
+      <pubDate>Sat, 05 Dec 2026 14:00:00 GMT</pubDate>
+      <description>05 Dec 2026, 15:00 - TechInc (Technologia Incognita) Louwesweg 1  Amsterdam Netherlands - Radar - A day of hacking on reticulum and mesh networking. Intros, presentations, workshops and more... This event is open to all technical levels and we welcome beginners - Doors Open 3PM We aim to help get you onboarded onto reticulum. For this we suggest bringing if you can one (or...</description>
     </item>
     <item>
       <title>Anarchist Repair Cafe &amp; end of 10</title>
