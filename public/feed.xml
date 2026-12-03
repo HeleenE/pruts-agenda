@@ -4,21 +4,7 @@
     <title>Pruts Agenda</title>
     <link>https://heleene.github.io/pruts-agenda/</link>
     <description>Upcoming hacker, maker and critical technology events.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 19:20:42 GMT</lastBuildDate>
-    <item>
-      <title>Water quality from space</title>
-      <link>https://waag.org/en/event/water-quality-space</link>
-      <guid isPermaLink="false">pruts-agenda:ef36644188921790de48ea23c4971268b5ac8e852860da9d59805a2049e85fea</guid>
-      <pubDate>Thu, 03 Dec 2026 18:30:00 GMT</pubDate>
-      <description>03 Dec 2026, 19:30 - Waag Futurelab, Nieuwmarkt 4, 1012CR Amsterdam - Waag - During this Waag Open on 3 December, you’ll discover how satellite data helps us measure water quality, and why human observations remain essential.</description>
-    </item>
-    <item>
-      <title>Chaos Amsterdam</title>
-      <link>https://radar.squat.net/en/event/amsterdam/chaos-amsterdam/2026-12-03/chaos-amsterdam</link>
-      <guid isPermaLink="false">pruts-agenda:b908272120908433a13897020c7acb0087baf5832640fc10bfc004871a2e977b</guid>
-      <pubDate>Thu, 03 Dec 2026 19:00:00 GMT</pubDate>
-      <description>03 Dec 2026, 20:00 - Budapest Pesthuislaan  Amsterdam Netherlands - Radar - A chaostreff in Amsterdam We meet every other Thursday. All creatures welcome. https://chaos.amsterdam/ Entrance is -in- the garden!</description>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 22:57:44 GMT</lastBuildDate>
     <item>
       <title>Mesh Networking with Reticulum</title>
       <link>https://radar.squat.net/en/event/reticulum-low-countries/2026-12-05/mesh-networking-reticulum</link>
@@ -172,6 +158,13 @@
       <guid isPermaLink="false">pruts-agenda:c51964592d2524228beed590f8ca166e861a068f1f605e3ad054f58ecbb13eb6</guid>
       <pubDate>Wed, 03 Feb 2027 18:30:00 GMT</pubDate>
       <description>03 Feb 2027, 19:30 - Technologia Incognita Louwesweg 1 Amsterdam Netherlands - Radar - Weekly social evening, every Wednesday from 19:30 till late, open to everyone! Non-members welcome, guests welcome, expats welcome, visiting hackers welcome, refugees welcome! Our phone number is listed at the front door. Give it a call, wait through the automated message, and...</description>
+    </item>
+    <item>
+      <title>I’ve got you under my skin</title>
+      <link>https://waag.org/en/event/ive-got-you-under-my-skin</link>
+      <guid isPermaLink="false">pruts-agenda:a7caca5e4de0339b6748e14f3e4372aa6c0dd75ce8ada35997860c51ff89bd30</guid>
+      <pubDate>Thu, 04 Feb 2027 18:30:00 GMT</pubDate>
+      <description>04 Feb 2027, 19:30 - Waag Futurelab, Nieuwmarkt 4, 1012CR Amsterdam - Waag - During this performative lecture Kexin Hao invites you to explore the inner workings of the human body. See you there?</description>
     </item>
     <item>
       <title>Hackerspace Social Evening</title>

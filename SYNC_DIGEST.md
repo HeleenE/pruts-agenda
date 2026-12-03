@@ -1,5 +1,18 @@
 # Pruts Agenda Sync Digest
 
+## 2026-12-03 23:57 CET
+
+1 new, 0 updated, 2 outdated, 0 deleted.
+
+### New events
+
+- **I’ve got you under my skin** - Thu 04 Feb 2027, 19:30 - Waag Futurelab, Nieuwmarkt 4, 1012CR Amsterdam - https://waag.org/en/event/ive-got-you-under-my-skin
+
+### Outdated events
+
+- **Water quality from space** - Thu 03 Dec 2026, 19:30 - Waag Futurelab, Nieuwmarkt 4, 1012CR Amsterdam - https://waag.org/en/event/water-quality-space
+- **Chaos Amsterdam** - Thu 03 Dec 2026, 20:00 - Budapest Pesthuislaan  Amsterdam Netherlands - https://radar.squat.net/en/event/amsterdam/chaos-amsterdam/2026-12-03/chaos-amsterdam
+
 ## 2026-12-02 20:20 CET
 
 1 new, 0 updated, 2 outdated, 0 deleted.
