@@ -13,31 +13,30 @@ X-PRUTS-UUID:e8242008-6e6b-43ad-8fa4-b384436724cd
 X-PRUTS-RADAR-ID:605640
 X-PRUTS-OCCURRENCE-ID:e8242008-6e6b-43ad-8fa4-b384436724cd:2026-12-05T15:00
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Mesh Networking with Reticulum
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 DTSTART:20261205T140000Z
 DTEND:20261205T224000Z
-DESCRIPTION:A day of hacking on reticulum and mesh networking. Intros\, pre
- sentations\, workshops and more... This event is open to all technical lev
- els and we welcome beginners - Doors Open 3PM We aim to help get you onboa
- rded onto reticulum. For this we suggest bringing if you can one (or more)
-  of the following: Mobile phone (this is enough to join the reticulum netw
- ork using a client) to join the network Laptop if you are interested to se
- t up your computer to join the reticulum network += and publish your own m
- icron sites (e.g. dynamic content) LoRa devices if you would like to flash
-  them to run reticulum rnodes Raspberry Pi 4 if you would like to help tes
- t our (under heavy development) mesh 'basestation' software for pis (which
-  is reachable via a web browser) We hope to have some spare devices for pe
- ople to play with also\, so if you cant bring a device dont worry! We can
-  help you get your first reticulum connections up and running and figure o
- ut what you would like to explore. There will likely be some short present
- ations sometime between 4pm and 6pm. - Reticulum on Tanmatsu - You?... We
-  welcome contributions and presentations. There will also be discussion an
- d hacking on various reticulum related projects. If you would like to add
-  something contact realitygaps on IRC/Matrix/email. If you can help with t
- he workshops please let us know.
+DESCRIPTION:A day of hacking on reticulum and mesh networking. This event i
+ s open to all technical levels and we welcome beginners - Doors Open 3PM W
+ e aim to help get you onboarded onto reticulum. For this we suggest bringi
+ ng if you can one (or more) of the following: Mobile phone (this is enough
+  to join the reticulum network using a client) to join the network Laptop
+  if you are interested to set up your computer to join the reticulum netwo
+ rk += and publish your own micron sites (e.g. dynamic content) LoRa device
+ s if you would like to flash them to run reticulum rnodes Raspberry Pi 4 i
+ f you would like to help test our (under heavy development) mesh 'basestat
+ ion' software for pis (which is reachable via a web browser) We hope to ha
+ ve some spare devices for people to play with also\, so if you cant bring
+  a device dont worry! We can help you get your first reticulum connections
+  up and running and figure out what you would like to explore. There will
+  likely be some short presentations sometime between 4pm and 6pm. - Reticu
+ lum on Tanmatsu - You?... We welcome contributions and presentations. Ther
+ e will also be discussion and hacking on various reticulum related project
+ s. If you would like to add something contact realitygaps on IRC/Matrix/em
+ ail. If you can help with the workshops please let us know.
 LOCATION:TechInc (Technologia Incognita) Louwesweg 1  Amsterdam Netherlands
 URL:https://radar.squat.net/en/event/reticulum-low-countries/2026-12-05/mes
  h-networking-reticulum
@@ -52,7 +51,7 @@ X-PRUTS-UUID:5af809da-f1a2-46da-bfd6-8984330dac28
 X-PRUTS-RADAR-ID:597113
 X-PRUTS-OCCURRENCE-ID:5af809da-f1a2-46da-bfd6-8984330dac28:2026-12-07T19:00
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Anarchist Repair Cafe & end of 10
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -81,7 +80,7 @@ X-PRUTS-UUID:da9a0577-257b-4d1f-9f14-5c369b537aa7
 X-PRUTS-RADAR-ID:605151
 X-PRUTS-OCCURRENCE-ID:da9a0577-257b-4d1f-9f14-5c369b537aa7:2026-12-09T19:00
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Tech Workers Coalition Public Gathering
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -110,7 +109,7 @@ X-PRUTS-UUID:98d1792a-3ebc-4597-ba63-cd413c7df5a3
 X-PRUTS-RADAR-ID:589343
 X-PRUTS-OCCURRENCE-ID:98d1792a-3ebc-4597-ba63-cd413c7df5a3:2026-12-09T19:30
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -134,7 +133,7 @@ X-PRUTS-UUID:waag:17a792f3-7cb5-4937-9932-fb3fc393dd4e
 X-PRUTS-RADAR-ID:waag:17a792f3-7cb5-4937-9932-fb3fc393dd4e
 X-PRUTS-OCCURRENCE-ID:waag:17a792f3-7cb5-4937-9932-fb3fc393dd4e:2026-12-10T
  16:00:00+00:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Open Socials Meetup: moderation
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -155,7 +154,7 @@ X-PRUTS-UUID:waag:02b4616b-e28c-4267-98d7-92e4783fd83c
 X-PRUTS-RADAR-ID:waag:02b4616b-e28c-4267-98d7-92e4783fd83c
 X-PRUTS-OCCURRENCE-ID:waag:02b4616b-e28c-4267-98d7-92e4783fd83c:2026-12-11T
  16:00:00+00:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Hyperscale
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -176,7 +175,7 @@ X-PRUTS-UUID:thehmm:10146-1797015600-1797048000@thehmm.nl
 X-PRUTS-RADAR-ID:thehmm:10146-1797015600-1797048000@thehmm.nl
 X-PRUTS-OCCURRENCE-ID:thehmm:10146-1797015600-1797048000@thehmm.nl:2026-12-
  11T19:00:00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Suggested For You: 10 Years of The Hmm
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -234,7 +233,7 @@ X-PRUTS-UUID:ac890608-d910-491c-8ece-0d71a43f9699
 X-PRUTS-RADAR-ID:593257
 X-PRUTS-OCCURRENCE-ID:ac890608-d910-491c-8ece-0d71a43f9699:2026-12-15T13:00
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:ABC Community  Bike Repair
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -271,7 +270,7 @@ X-PRUTS-UUID:fc42e61c-de36-42d7-91d5-d9e312627a2d
 X-PRUTS-RADAR-ID:589344
 X-PRUTS-OCCURRENCE-ID:fc42e61c-de36-42d7-91d5-d9e312627a2d:2026-12-16T19:30
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -295,7 +294,7 @@ X-PRUTS-UUID:97161c47-cdd0-46ba-9edf-a3d3e8e8ca45
 X-PRUTS-RADAR-ID:577378
 X-PRUTS-OCCURRENCE-ID:97161c47-cdd0-46ba-9edf-a3d3e8e8ca45:2026-12-17T20:00
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -316,7 +315,7 @@ X-PRUTS-UUID:67c9e384-6d34-4179-bbeb-4ebe0ba5e3fa
 X-PRUTS-RADAR-ID:589345
 X-PRUTS-OCCURRENCE-ID:67c9e384-6d34-4179-bbeb-4ebe0ba5e3fa:2026-12-23T19:30
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -339,7 +338,7 @@ X-PRUTS-SOURCE:
 X-PRUTS-UUID:manual:ccc-40c3-2026
 X-PRUTS-RADAR-ID:ccc-40c3-2026
 X-PRUTS-OCCURRENCE-ID:manual:ccc-40c3-2026:2026-12-27T00:00:00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:40th Chaos Communication Congress
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -358,7 +357,7 @@ X-PRUTS-UUID:b5c2aa13-f1d8-4be1-87d3-bd4ae1f82c53
 X-PRUTS-RADAR-ID:589346
 X-PRUTS-OCCURRENCE-ID:b5c2aa13-f1d8-4be1-87d3-bd4ae1f82c53:2026-12-30T19:30
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -382,7 +381,7 @@ X-PRUTS-UUID:ce0d6607-7d08-4ddf-b9f2-f7cfac96ebc7
 X-PRUTS-RADAR-ID:577379
 X-PRUTS-OCCURRENCE-ID:ce0d6607-7d08-4ddf-b9f2-f7cfac96ebc7:2026-12-31T20:00
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -403,7 +402,7 @@ X-PRUTS-UUID:76425267-89cf-46a4-9d46-ff14b73cee70
 X-PRUTS-RADAR-ID:589347
 X-PRUTS-OCCURRENCE-ID:76425267-89cf-46a4-9d46-ff14b73cee70:2027-01-06T19:30
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -427,7 +426,7 @@ X-PRUTS-UUID:waag:1e23c37a-7e22-4322-8a48-6cff95556a36
 X-PRUTS-RADAR-ID:waag:1e23c37a-7e22-4322-8a48-6cff95556a36
 X-PRUTS-OCCURRENCE-ID:waag:1e23c37a-7e22-4322-8a48-6cff95556a36:2027-01-07T
  18:30:00+00:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Algodance
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -445,7 +444,7 @@ X-PRUTS-UUID:dc01b871-8c05-4ee5-8d3a-4aae2f2c25e9
 X-PRUTS-RADAR-ID:589348
 X-PRUTS-OCCURRENCE-ID:dc01b871-8c05-4ee5-8d3a-4aae2f2c25e9:2027-01-13T19:30
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -469,7 +468,7 @@ X-PRUTS-UUID:475ae464-11e8-4814-bb3c-30ca57ba27dd
 X-PRUTS-RADAR-ID:577380
 X-PRUTS-OCCURRENCE-ID:475ae464-11e8-4814-bb3c-30ca57ba27dd:2027-01-14T20:00
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -490,7 +489,7 @@ X-PRUTS-UUID:69ca7234-3296-4c6c-926c-b87b01815e92
 X-PRUTS-RADAR-ID:589349
 X-PRUTS-OCCURRENCE-ID:69ca7234-3296-4c6c-926c-b87b01815e92:2027-01-20T19:30
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -514,7 +513,7 @@ X-PRUTS-UUID:7804c1d9-0d0a-4136-997c-8ddf93f70752
 X-PRUTS-RADAR-ID:589350
 X-PRUTS-OCCURRENCE-ID:7804c1d9-0d0a-4136-997c-8ddf93f70752:2027-01-27T19:30
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -538,7 +537,7 @@ X-PRUTS-UUID:d82b2b7a-34b1-4896-8c39-032569573cde
 X-PRUTS-RADAR-ID:577381
 X-PRUTS-OCCURRENCE-ID:d82b2b7a-34b1-4896-8c39-032569573cde:2027-01-28T20:00
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -559,7 +558,7 @@ X-PRUTS-UUID:ddcacb40-33a5-4711-a614-1b528794b4e6
 X-PRUTS-RADAR-ID:589351
 X-PRUTS-OCCURRENCE-ID:ddcacb40-33a5-4711-a614-1b528794b4e6:2027-02-03T19:30
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -583,7 +582,7 @@ X-PRUTS-UUID:waag:6269c064-37e7-425e-8d24-64d6ffc7ddbf
 X-PRUTS-RADAR-ID:waag:6269c064-37e7-425e-8d24-64d6ffc7ddbf
 X-PRUTS-OCCURRENCE-ID:waag:6269c064-37e7-425e-8d24-64d6ffc7ddbf:2027-02-04T
  18:30:00+00:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:I’ve got you under my skin
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -603,7 +602,7 @@ X-PRUTS-UUID:0a61e485-14a7-472b-a515-1b520c31681e
 X-PRUTS-RADAR-ID:589352
 X-PRUTS-OCCURRENCE-ID:0a61e485-14a7-472b-a515-1b520c31681e:2027-02-10T19:30
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -627,7 +626,7 @@ X-PRUTS-UUID:9932f060-4274-4833-9aa0-5251eefecf50
 X-PRUTS-RADAR-ID:577382
 X-PRUTS-OCCURRENCE-ID:9932f060-4274-4833-9aa0-5251eefecf50:2027-02-11T20:00
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -648,7 +647,7 @@ X-PRUTS-UUID:2c530f6b-c0e2-4e71-8c79-2644f5b6f6ba
 X-PRUTS-RADAR-ID:589353
 X-PRUTS-OCCURRENCE-ID:2c530f6b-c0e2-4e71-8c79-2644f5b6f6ba:2027-02-17T19:30
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -672,7 +671,7 @@ X-PRUTS-UUID:31252d9b-88de-4e6e-93f3-57361e579b4d
 X-PRUTS-RADAR-ID:589354
 X-PRUTS-OCCURRENCE-ID:31252d9b-88de-4e6e-93f3-57361e579b4d:2027-02-24T19:30
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -696,7 +695,7 @@ X-PRUTS-UUID:1d6fb487-fca6-4c50-9d2e-0a53647d3806
 X-PRUTS-RADAR-ID:577383
 X-PRUTS-OCCURRENCE-ID:1d6fb487-fca6-4c50-9d2e-0a53647d3806:2027-02-25T20:00
  :00+01:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -710,13 +709,37 @@ URL:https://radar.squat.net/en/event/amsterdam/chaos-amsterdam/2027-02-25/c
 CATEGORIES:bar/cafe\,discussion/presentation\,meeting\,ccc
 END:VEVENT
 BEGIN:VEVENT
+UID:f5a037343aa5b1ee36148196bd51f9f416bbc2480bca31f0a6eacd4523f80884@pruts-
+ agenda.local
+X-PRUTS-SOURCE:radar
+X-PRUTS-UUID:5a0b864c-a5f2-4655-9112-ae6c5a1e33b6
+X-PRUTS-RADAR-ID:589355
+X-PRUTS-OCCURRENCE-ID:5a0b864c-a5f2-4655-9112-ae6c5a1e33b6:2027-03-03T19:30
+ :00+01:00
+DTSTAMP:20261205T052110Z
+SUMMARY:Hackerspace Social Evening
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270303T183000Z
+DTEND:20270303T183000Z
+DESCRIPTION:Weekly social evening\, every Wednesday from 19:30 till late\,
+  open to everyone! Non-members welcome\, guests welcome\, expats welcome\,
+  visiting hackers welcome\, refugees welcome! Our phone number is listed a
+ t the front door. Give it a call\, wait through the automated message\, an
+ d someone should answer it and help you in.
+LOCATION:Technologia Incognita Louwesweg 1 Amsterdam Netherlands
+URL:https://radar.squat.net/en/event/amsterdam/technologia-incognita/2027-0
+ 3-03/hackerspace-social-evening
+CATEGORIES:work space/diy
+END:VEVENT
+BEGIN:VEVENT
 UID:5dcf5d3deac925e519d6abbf9507de696d5859c1717815547af8d8357dc3a98d@pruts-
  agenda.local
 X-PRUTS-SOURCE:
 X-PRUTS-UUID:manual:fab27-oulu-2027
 X-PRUTS-RADAR-ID:fab27-oulu-2027
 X-PRUTS-OCCURRENCE-ID:manual:fab27-oulu-2027:2027-08-01T00:00:00+02:00
-DTSTAMP:20261204T121118Z
+DTSTAMP:20261205T052110Z
 SUMMARY:FAB27 Oulu
 STATUS:CONFIRMED
 TRANSP:OPAQUE
