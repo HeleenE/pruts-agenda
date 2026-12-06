@@ -1,5 +1,13 @@
 # Pruts Agenda Sync Digest
 
+## 2026-12-06 05:58 CET
+
+0 new, 0 updated, 1 outdated, 0 deleted.
+
+### Outdated events
+
+- **Mesh Networking with Reticulum** - Sat 05 Dec 2026, 15:00 - TechInc (Technologia Incognita) Louwesweg 1  Amsterdam Netherlands - https://radar.squat.net/en/event/reticulum-low-countries/2026-12-05/mesh-networking-reticulum
+
 ## 2026-12-05 06:21 CET
 
 1 new, 0 updated, 0 outdated, 0 deleted.
