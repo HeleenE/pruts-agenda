@@ -1,5 +1,15 @@
 # Pruts Agenda Sync Digest
 
+## 2026-12-09 09:42 CET
+
+3 new, 0 updated, 0 outdated, 0 deleted.
+
+### New events
+
+- **Anarchist Repair Cafe & end of 10** - Mon 04 Jan 2027, 19:00 - LAG Eerste Schinkelstraat 14-16  Amsterdam Pays-Bas - https://radar.squat.net/en/event/amsterdam/lag/2027-01-04/anarchist-repair-cafe-end-10
+- **Anarchist Repair Cafe & end of 10** - Mon 01 Feb 2027, 19:00 - LAG Eerste Schinkelstraat 14-16  Amsterdam Pays-Bas - https://radar.squat.net/en/event/amsterdam/lag/2027-02-01/anarchist-repair-cafe-end-10
+- **Anarchist Repair Cafe & end of 10** - Mon 01 Mar 2027, 19:00 - LAG Eerste Schinkelstraat 14-16  Amsterdam Pays-Bas - https://radar.squat.net/en/event/amsterdam/lag/2027-03-01/anarchist-repair-cafe-end-10
+
 ## 2026-12-08 10:08 CET
 
 0 new, 0 updated, 0 outdated, 0 deleted.
