@@ -1,5 +1,14 @@
 # Pruts Agenda Sync Digest
 
+## 2026-12-10 13:12 CET
+
+0 new, 0 updated, 2 outdated, 0 deleted.
+
+### Outdated events
+
+- **Tech Workers Coalition Public Gathering** - Wed 09 Dec 2026, 19:00 - Joe's Garage Pretoriusstraat 43  Amsterdam Pays-Bas - https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-09/tech-workers-coalition-public-gathering
+- **Hackerspace Social Evening** - Wed 09 Dec 2026, 19:30 - Technologia Incognita Louwesweg 1 Amsterdam Netherlands - https://radar.squat.net/en/event/amsterdam/technologia-incognita/2026-12-09/hackerspace-social-evening
+
 ## 2026-12-09 09:42 CET
 
 3 new, 0 updated, 0 outdated, 0 deleted.
