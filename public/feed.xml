@@ -4,14 +4,7 @@
     <title>Pruts Agenda</title>
     <link>https://heleene.github.io/pruts-agenda/</link>
     <description>Upcoming hacker, maker and critical technology events.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 12:12:21 GMT</lastBuildDate>
-    <item>
-      <title>Open Socials Meetup: moderation</title>
-      <link>https://waag.org/en/event/open-socials-club-dec</link>
-      <guid isPermaLink="false">pruts-agenda:dfdb66e90eea30b67cf2086df9384c526baefbf3dab7739ed8539d7a1b5fe286</guid>
-      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
-      <description>10 Dec 2026, 17:00 - Waag Futurelab, Nieuwmarkt 4, 1012CR Amsterdam - Waag - How does content moderation work on open socials? Find out at the Open Socials Meetup on Thursday 10 December, the meetup for everyone that wants to help shape the future of social media.</description>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 12:56:07 GMT</lastBuildDate>
     <item>
       <title>Hyperscale</title>
       <link>https://waag.org/en/event/hyperscale</link>
@@ -200,6 +193,13 @@
       <guid isPermaLink="false">pruts-agenda:f5a037343aa5b1ee36148196bd51f9f416bbc2480bca31f0a6eacd4523f80884</guid>
       <pubDate>Wed, 03 Mar 2027 18:30:00 GMT</pubDate>
       <description>03 Mar 2027, 19:30 - Technologia Incognita Louwesweg 1 Amsterdam Netherlands - Radar - Weekly social evening, every Wednesday from 19:30 till late, open to everyone! Non-members welcome, guests welcome, expats welcome, visiting hackers welcome, refugees welcome! Our phone number is listed at the front door. Give it a call, wait through the automated message, and...</description>
+    </item>
+    <item>
+      <title>Hackerspace Social Evening</title>
+      <link>https://radar.squat.net/en/event/amsterdam/technologia-incognita/2027-03-10/hackerspace-social-evening</link>
+      <guid isPermaLink="false">pruts-agenda:29b98787852f16a7f184427b700e9da13b5a4c5aed6789c4bff5fbd7da24e97d</guid>
+      <pubDate>Wed, 10 Mar 2027 18:30:00 GMT</pubDate>
+      <description>10 Mar 2027, 19:30 - Technologia Incognita Louwesweg 1 Amsterdam Netherlands - Radar - Weekly social evening, every Wednesday from 19:30 till late, open to everyone! Non-members welcome, guests welcome, expats welcome, visiting hackers welcome, refugees welcome! Our phone number is listed at the front door. Give it a call, wait through the automated message, and...</description>
     </item>
     <item>
       <title>FAB27 Oulu</title>
