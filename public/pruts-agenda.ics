@@ -6,85 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Pruts Agenda
 X-WR-TIMEZONE:Europe/Amsterdam
 BEGIN:VEVENT
-UID:72632dd6785feee0968c4bf0b7e3fd4714eb9143e1d7b445193a6bc941fc85b1@pruts-
- agenda.local
-X-PRUTS-SOURCE:waag
-X-PRUTS-UUID:waag:02b4616b-e28c-4267-98d7-92e4783fd83c
-X-PRUTS-RADAR-ID:waag:02b4616b-e28c-4267-98d7-92e4783fd83c
-X-PRUTS-OCCURRENCE-ID:waag:02b4616b-e28c-4267-98d7-92e4783fd83c:2026-12-11T
- 16:00:00+00:00
-DTSTAMP:20261211T125607Z
-SUMMARY:Hyperscale
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-DTSTART:20261211T160000Z
-DTEND:20261211T173000Z
-DESCRIPTION:On 11 December\, we meet at SPUI25 to celebrate the launch of H
- yperscale: The Ambition and Excess of Big Tech’s Data Empires\, the late
- st book by tech critic Paris Marx.
-LOCATION:SPUI25\, Amsterdam
-URL:https://waag.org/en/event/hyperscale
-CATEGORIES:Waag
-END:VEVENT
-BEGIN:VEVENT
-UID:b9e0967285f689035934597cb90689f3d42442591093088787ce8b1b9cf91914@pruts-
- agenda.local
-X-PRUTS-SOURCE:thehmm
-X-PRUTS-UUID:thehmm:10146-1797015600-1797048000@thehmm.nl
-X-PRUTS-RADAR-ID:thehmm:10146-1797015600-1797048000@thehmm.nl
-X-PRUTS-OCCURRENCE-ID:thehmm:10146-1797015600-1797048000@thehmm.nl:2026-12-
- 11T19:00:00+01:00
-DTSTAMP:20261211T125607Z
-SUMMARY:Suggested For You: 10 Years of The Hmm
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-DTSTART:20261211T180000Z
-DTEND:20261212T030000Z
-DESCRIPTION:Earlier this year\, the internet was briefly filled with the ho
- pe that 2026 might become the new 2016. In quasi-historical fashion\, user
- s resurfaced early Instagram filters and interfaces\, Tumblr-motivational
-  quotes\, old memes\, and other fragments of a supposedly simpler internet
- . Collectively\, it became a meditation on how social media used to be bet
- ter\, or at least how much it felt better. Though users relied on a more g
- eneralised nostalgia to resurrect the aesthetic of the time\, they were\,
-  in a sense\, correct. The internet really did feel different. 2016 was th
- e year that all news feeds became algorithmic\, and with it our relationsh
- ip with social media fundamentally changed.\n\nSerendipitously\, The Hmm w
- as also born ten years ago\, in 2016. Since then\, we have tried to trace\
- , interrogate and intervene in the forces shaping our online lives\, inclu
- ding the algorithmic feed itself. To celebrate this legacy\, we are throwi
- ng a festive evening at W139 in Amsterdam\, filled with performances\, wor
- kshops\, drinks and more.\n‎\n‎Suggested For You: Reflecting on a deca
- de in the feed\nThe evening will also mark the launch of our 10-year anniv
- ersary publication: Suggested For You: Reflecting on a Decade in the Feed.
-  Part celebration\, part reflection\, the book looks back at the algorithm
- ic feed and the decade of internet cultures that has unfolded around it. F
- eaturing essays\, interviews\, image contributions and artist profiles fro
- m Ruba Al-Sweel\, Evelyn Austin and Rejo Zenger\, Jak Ritger\, Soyun Park
-  and Leo Scarin\, Noura Tafeche\, Neema Githere\, Alex Quicho\, Constant D
- ullaart\, Mamali Shafahi and Ali Eslami\, Danielle Brathwaite-Shirley\, K
-  Allado McDowell and Aidan Walker\, the publication brings together a rang
- e of perspectives on how the algorithmic feed has come to shape life onlin
- e.\nYou can already pre-order the book! It will be available to pick-up an
- d purchase at the event.\n‎\nProgram\n19.00–22.00 at W139 \n\nClassic
-  5-minute talks by members of The Hmm team and board\n\nThe launch of our
-  book Suggested For You\n\nPerformance lecture by Macarena Magaña Villar\
- nAlgodance\, an interactive installation by Marit Hoefsloot and Julie van
-  Essen\n\nThe Hmm’s Hotline\, to share your thoughts and questions on ou
- r theme for next year\n\nMake Your Own Slopject\, ongoing workshop\n\n\n22
- .00–4.00 at Bar San Francisco \n\nLive set by Jochem Joost\nDj sets by j
- ustin case & jujulove\n\n\nWhat you need to know\n📅 Date: Friday 11 Dec
- ember 2026\n🕗 Times: 19.00–4.00 CET\n📍 Location: from 19:00–22:0
- 0 at W139\, Warmoesstraat 139\, 1012 JB Amsterdam & from 22:00–1:00 at B
- ar San Francisco\, Zeedijk 40\, 1012 AZ Amsterdam\n🎟 Tickets: Free\, bu
- t please register! \n\n‎\n\n‎💚 This programme is kindly supported b
- y the Stimuleringsfonds Creatieve Industry\, Amsterdams Fonds voor de Kuns
- t and Het Cultuurfonds. The publication Suggested For You is supported by
-  Mondriaanfonds.
-URL:https://thehmm.nl/event/celebrating-10-years-of-the-hmm-book-launch/
-CATEGORIES:The Hmm
-END:VEVENT
-BEGIN:VEVENT
 UID:8a6ca5f685b71932e5d64c64a1b1b17c9289443cdac7fec66211862c0a4c4c46@pruts-
  agenda.local
 X-PRUTS-SOURCE:radar
@@ -92,7 +13,7 @@ X-PRUTS-UUID:ac890608-d910-491c-8ece-0d71a43f9699
 X-PRUTS-RADAR-ID:593257
 X-PRUTS-OCCURRENCE-ID:ac890608-d910-491c-8ece-0d71a43f9699:2026-12-15T13:00
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:ABC Community  Bike Repair
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -129,7 +50,7 @@ X-PRUTS-UUID:fc42e61c-de36-42d7-91d5-d9e312627a2d
 X-PRUTS-RADAR-ID:589344
 X-PRUTS-OCCURRENCE-ID:fc42e61c-de36-42d7-91d5-d9e312627a2d:2026-12-16T19:30
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -153,7 +74,7 @@ X-PRUTS-UUID:97161c47-cdd0-46ba-9edf-a3d3e8e8ca45
 X-PRUTS-RADAR-ID:577378
 X-PRUTS-OCCURRENCE-ID:97161c47-cdd0-46ba-9edf-a3d3e8e8ca45:2026-12-17T20:00
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -174,7 +95,7 @@ X-PRUTS-UUID:67c9e384-6d34-4179-bbeb-4ebe0ba5e3fa
 X-PRUTS-RADAR-ID:589345
 X-PRUTS-OCCURRENCE-ID:67c9e384-6d34-4179-bbeb-4ebe0ba5e3fa:2026-12-23T19:30
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -197,7 +118,7 @@ X-PRUTS-SOURCE:
 X-PRUTS-UUID:manual:ccc-40c3-2026
 X-PRUTS-RADAR-ID:ccc-40c3-2026
 X-PRUTS-OCCURRENCE-ID:manual:ccc-40c3-2026:2026-12-27T00:00:00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:40th Chaos Communication Congress
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -216,7 +137,7 @@ X-PRUTS-UUID:b5c2aa13-f1d8-4be1-87d3-bd4ae1f82c53
 X-PRUTS-RADAR-ID:589346
 X-PRUTS-OCCURRENCE-ID:b5c2aa13-f1d8-4be1-87d3-bd4ae1f82c53:2026-12-30T19:30
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -240,7 +161,7 @@ X-PRUTS-UUID:ce0d6607-7d08-4ddf-b9f2-f7cfac96ebc7
 X-PRUTS-RADAR-ID:577379
 X-PRUTS-OCCURRENCE-ID:ce0d6607-7d08-4ddf-b9f2-f7cfac96ebc7:2026-12-31T20:00
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -261,7 +182,7 @@ X-PRUTS-UUID:26af8259-c8dc-428a-bc8e-535f2090bdf8
 X-PRUTS-RADAR-ID:606642
 X-PRUTS-OCCURRENCE-ID:26af8259-c8dc-428a-bc8e-535f2090bdf8:2027-01-04T19:00
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Anarchist Repair Cafe & end of 10
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -290,7 +211,7 @@ X-PRUTS-UUID:76425267-89cf-46a4-9d46-ff14b73cee70
 X-PRUTS-RADAR-ID:589347
 X-PRUTS-OCCURRENCE-ID:76425267-89cf-46a4-9d46-ff14b73cee70:2027-01-06T19:30
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -314,7 +235,7 @@ X-PRUTS-UUID:waag:1e23c37a-7e22-4322-8a48-6cff95556a36
 X-PRUTS-RADAR-ID:waag:1e23c37a-7e22-4322-8a48-6cff95556a36
 X-PRUTS-OCCURRENCE-ID:waag:1e23c37a-7e22-4322-8a48-6cff95556a36:2027-01-07T
  18:30:00+00:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Algodance
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -332,7 +253,7 @@ X-PRUTS-UUID:dc01b871-8c05-4ee5-8d3a-4aae2f2c25e9
 X-PRUTS-RADAR-ID:589348
 X-PRUTS-OCCURRENCE-ID:dc01b871-8c05-4ee5-8d3a-4aae2f2c25e9:2027-01-13T19:30
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -356,7 +277,7 @@ X-PRUTS-UUID:475ae464-11e8-4814-bb3c-30ca57ba27dd
 X-PRUTS-RADAR-ID:577380
 X-PRUTS-OCCURRENCE-ID:475ae464-11e8-4814-bb3c-30ca57ba27dd:2027-01-14T20:00
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -377,7 +298,7 @@ X-PRUTS-UUID:69ca7234-3296-4c6c-926c-b87b01815e92
 X-PRUTS-RADAR-ID:589349
 X-PRUTS-OCCURRENCE-ID:69ca7234-3296-4c6c-926c-b87b01815e92:2027-01-20T19:30
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -401,7 +322,7 @@ X-PRUTS-UUID:7804c1d9-0d0a-4136-997c-8ddf93f70752
 X-PRUTS-RADAR-ID:589350
 X-PRUTS-OCCURRENCE-ID:7804c1d9-0d0a-4136-997c-8ddf93f70752:2027-01-27T19:30
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -425,7 +346,7 @@ X-PRUTS-UUID:d82b2b7a-34b1-4896-8c39-032569573cde
 X-PRUTS-RADAR-ID:577381
 X-PRUTS-OCCURRENCE-ID:d82b2b7a-34b1-4896-8c39-032569573cde:2027-01-28T20:00
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -446,7 +367,7 @@ X-PRUTS-UUID:05b0518d-507f-464b-bdd8-5b4d487ebcdd
 X-PRUTS-RADAR-ID:606750
 X-PRUTS-OCCURRENCE-ID:05b0518d-507f-464b-bdd8-5b4d487ebcdd:2027-02-01T19:00
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Anarchist Repair Cafe & end of 10
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -475,7 +396,7 @@ X-PRUTS-UUID:ddcacb40-33a5-4711-a614-1b528794b4e6
 X-PRUTS-RADAR-ID:589351
 X-PRUTS-OCCURRENCE-ID:ddcacb40-33a5-4711-a614-1b528794b4e6:2027-02-03T19:30
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -499,7 +420,7 @@ X-PRUTS-UUID:waag:6269c064-37e7-425e-8d24-64d6ffc7ddbf
 X-PRUTS-RADAR-ID:waag:6269c064-37e7-425e-8d24-64d6ffc7ddbf
 X-PRUTS-OCCURRENCE-ID:waag:6269c064-37e7-425e-8d24-64d6ffc7ddbf:2027-02-04T
  18:30:00+00:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:I’ve got you under my skin
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -519,7 +440,7 @@ X-PRUTS-UUID:0a61e485-14a7-472b-a515-1b520c31681e
 X-PRUTS-RADAR-ID:589352
 X-PRUTS-OCCURRENCE-ID:0a61e485-14a7-472b-a515-1b520c31681e:2027-02-10T19:30
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -543,7 +464,7 @@ X-PRUTS-UUID:9932f060-4274-4833-9aa0-5251eefecf50
 X-PRUTS-RADAR-ID:577382
 X-PRUTS-OCCURRENCE-ID:9932f060-4274-4833-9aa0-5251eefecf50:2027-02-11T20:00
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -564,7 +485,7 @@ X-PRUTS-UUID:2c530f6b-c0e2-4e71-8c79-2644f5b6f6ba
 X-PRUTS-RADAR-ID:589353
 X-PRUTS-OCCURRENCE-ID:2c530f6b-c0e2-4e71-8c79-2644f5b6f6ba:2027-02-17T19:30
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -588,7 +509,7 @@ X-PRUTS-UUID:31252d9b-88de-4e6e-93f3-57361e579b4d
 X-PRUTS-RADAR-ID:589354
 X-PRUTS-OCCURRENCE-ID:31252d9b-88de-4e6e-93f3-57361e579b4d:2027-02-24T19:30
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -612,7 +533,7 @@ X-PRUTS-UUID:1d6fb487-fca6-4c50-9d2e-0a53647d3806
 X-PRUTS-RADAR-ID:577383
 X-PRUTS-OCCURRENCE-ID:1d6fb487-fca6-4c50-9d2e-0a53647d3806:2027-02-25T20:00
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -633,7 +554,7 @@ X-PRUTS-UUID:9fc2df70-d888-48ad-8834-fc60fdbc908b
 X-PRUTS-RADAR-ID:606751
 X-PRUTS-OCCURRENCE-ID:9fc2df70-d888-48ad-8834-fc60fdbc908b:2027-03-01T19:00
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Anarchist Repair Cafe & end of 10
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -662,7 +583,7 @@ X-PRUTS-UUID:5a0b864c-a5f2-4655-9112-ae6c5a1e33b6
 X-PRUTS-RADAR-ID:589355
 X-PRUTS-OCCURRENCE-ID:5a0b864c-a5f2-4655-9112-ae6c5a1e33b6:2027-03-03T19:30
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -686,7 +607,7 @@ X-PRUTS-UUID:997ee240-5b2a-4caf-be54-3013667ddb09
 X-PRUTS-RADAR-ID:589356
 X-PRUTS-OCCURRENCE-ID:997ee240-5b2a-4caf-be54-3013667ddb09:2027-03-10T19:30
  :00+01:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -709,7 +630,7 @@ X-PRUTS-SOURCE:
 X-PRUTS-UUID:manual:fab27-oulu-2027
 X-PRUTS-RADAR-ID:fab27-oulu-2027
 X-PRUTS-OCCURRENCE-ID:manual:fab27-oulu-2027:2027-08-01T00:00:00+02:00
-DTSTAMP:20261211T125607Z
+DTSTAMP:20261212T130354Z
 SUMMARY:FAB27 Oulu
 STATUS:CONFIRMED
 TRANSP:OPAQUE
