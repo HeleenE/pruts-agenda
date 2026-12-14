@@ -1,5 +1,13 @@
 # Pruts Agenda Sync Digest
 
+## 2026-12-14 12:42 CET
+
+1 new, 0 updated, 0 outdated, 0 deleted.
+
+### New events
+
+- **Chaos Amsterdam** - Thu 11 Mar 2027, 20:00 - Budapest Pesthuislaan  Amsterdam Netherlands - https://radar.squat.net/en/event/amsterdam/chaos-amsterdam/2027-03-11/chaos-amsterdam
+
 ## 2026-12-13 11:55 CET
 
 0 new, 0 updated, 0 outdated, 0 deleted.
