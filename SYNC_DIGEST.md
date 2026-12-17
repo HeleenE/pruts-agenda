@@ -1,5 +1,17 @@
 # Pruts Agenda Sync Digest
 
+## 2026-12-17 04:58 CET
+
+1 new, 0 updated, 1 outdated, 0 deleted.
+
+### New events
+
+- **The Good, the Bad, the Weird** - Sat 26 Dec 2026, 19:00 - Budapest Pesthuislaan  Amsterdam Netherlands - https://radar.squat.net/en/event/amsterdam/jeffreys-cinemas/2026-12-26/good-bad-weird
+
+### Outdated events
+
+- **Hackerspace Social Evening** - Wed 16 Dec 2026, 19:30 - Technologia Incognita Louwesweg 1 Amsterdam Netherlands - https://radar.squat.net/en/event/amsterdam/technologia-incognita/2026-12-16/hackerspace-social-evening
+
 ## 2026-12-16 11:39 CET
 
 0 new, 0 updated, 0 outdated, 0 deleted.
