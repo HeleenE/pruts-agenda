@@ -1,5 +1,13 @@
 # Pruts Agenda Sync Digest
 
+## 2026-12-19 04:14 CET
+
+0 new, 0 updated, 0 outdated, 0 deleted.
+
+### Source warnings
+
+- Unavailable: Radar
+
 ## 2026-12-18 04:20 CET
 
 0 new, 0 updated, 0 outdated, 0 deleted.
