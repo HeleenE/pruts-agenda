@@ -1,5 +1,13 @@
 # Pruts Agenda Sync Digest
 
+## 2026-12-22 05:56 CET
+
+1 new, 0 updated, 0 outdated, 0 deleted.
+
+### New events
+
+- **Hackerspace Social Evening** - Wed 17 Mar 2027, 19:30 - Technologia Incognita Louwesweg 1 Amsterdam Netherlands - https://radar.squat.net/en/event/amsterdam/technologia-incognita/2027-03-17/hackerspace-social-evening
+
 ## 2026-12-21 04:16 CET
 
 0 new, 0 updated, 0 outdated, 0 deleted.
