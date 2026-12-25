@@ -1,5 +1,17 @@
 # Pruts Agenda Sync Digest
 
+## 2026-12-25 04:57 CET
+
+1 new, 0 updated, 0 outdated, 0 deleted.
+
+### New events
+
+- **Open Socials Meetup: art and culture without big tech** - Thu 21 Jan 2027, 17:00 - Waag Futurelab, Nieuwmarkt 4, 1012CR Amsterdam - https://waag.org/en/event/open-socials-meetup-art-and-culture-without-big-tech
+
+### Source warnings
+
+- Unavailable: Radar
+
 ## 2026-12-24 05:15 CET
 
 0 new, 0 updated, 0 outdated, 0 deleted.
