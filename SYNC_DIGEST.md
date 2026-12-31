@@ -1,5 +1,14 @@
 # Pruts Agenda Sync Digest
 
+## 2026-12-31 05:27 CET
+
+0 new, 0 updated, 2 outdated, 0 deleted.
+
+### Outdated events
+
+- **40th Chaos Communication Congress** - Sun 27 Dec 2026 - Hamburg Messe, Messeplatz 1, 20357 Hamburg, Germany - https://events.ccc.de/calendar/
+- **Hackerspace Social Evening** - Wed 30 Dec 2026, 19:30 - Technologia Incognita Louwesweg 1 Amsterdam Netherlands - https://radar.squat.net/en/event/amsterdam/technologia-incognita/2026-12-30/hackerspace-social-evening
+
 ## 2026-12-30 05:16 CET
 
 0 new, 0 updated, 0 outdated, 0 deleted.
