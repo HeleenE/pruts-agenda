@@ -1,5 +1,18 @@
 # Pruts Agenda Sync Digest
 
+## 2027-01-01 05:44 CET
+
+2 new, 0 updated, 1 outdated, 0 deleted.
+
+### New events
+
+- **Tech Workers Coalition Public Gathering** - Wed 27 Jan 2027, 19:00 - Joe's Garage Pretoriusstraat 43  Amsterdam Pays-Bas - https://radar.squat.net/en/event/amsterdam/joes-garage/2027-01-27/tech-workers-coalition-public-gathering
+- **Hackerspace Social Evening** - Wed 31 Mar 2027, 19:30 - Technologia Incognita Louwesweg 1 Amsterdam Netherlands - https://radar.squat.net/en/event/amsterdam/technologia-incognita/2027-03-31/hackerspace-social-evening
+
+### Outdated events
+
+- **Chaos Amsterdam** - Thu 31 Dec 2026, 20:00 - Budapest Pesthuislaan  Amsterdam Netherlands - https://radar.squat.net/en/event/amsterdam/chaos-amsterdam/2026-12-31/chaos-amsterdam
+
 ## 2026-12-31 05:27 CET
 
 0 new, 0 updated, 2 outdated, 0 deleted.

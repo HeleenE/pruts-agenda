@@ -4,14 +4,7 @@
     <title>Pruts Agenda</title>
     <link>https://heleene.github.io/pruts-agenda/</link>
     <description>Upcoming hacker, maker and critical technology events.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 04:27:48 GMT</lastBuildDate>
-    <item>
-      <title>Chaos Amsterdam</title>
-      <link>https://radar.squat.net/en/event/amsterdam/chaos-amsterdam/2026-12-31/chaos-amsterdam</link>
-      <guid isPermaLink="false">pruts-agenda:9f56660619cc50e0b4fc6ae796b84908b8daad60dd51216ff6b51998521a934f</guid>
-      <pubDate>Thu, 31 Dec 2026 19:00:00 GMT</pubDate>
-      <description>31 Dec 2026, 20:00 - Budapest Pesthuislaan  Amsterdam Netherlands - Radar - A chaostreff in Amsterdam We meet every other Thursday. All creatures welcome. https://chaos.amsterdam/ Entrance is -in- the garden!</description>
-    </item>
+    <lastBuildDate>Fri, 01 Jan 2027 04:44:55 GMT</lastBuildDate>
     <item>
       <title>Anarchist Repair Cafe &amp; end of 10</title>
       <link>https://radar.squat.net/en/event/amsterdam/lag/2027-01-04/anarchist-repair-cafe-end-10</link>
@@ -60,6 +53,13 @@
       <guid isPermaLink="false">pruts-agenda:41a7bd6b85ae3f58f915acfa650cc0a260c3b82c241155c017de5e7d083d91b6</guid>
       <pubDate>Thu, 21 Jan 2027 16:00:00 GMT</pubDate>
       <description>21 Jan 2027, 17:00 - Waag Futurelab, Nieuwmarkt 4, 1012CR Amsterdam - Waag - Wat kunnen musea en culturele instellingen met open socials? Ontdek het tijdens de Open Socials Meetup op donderdag 21 januari, voor iedereen die mee wilt bouwen aan de toekomst van sociale media.</description>
+    </item>
+    <item>
+      <title>Tech Workers Coalition Public Gathering</title>
+      <link>https://radar.squat.net/en/event/amsterdam/joes-garage/2027-01-27/tech-workers-coalition-public-gathering</link>
+      <guid isPermaLink="false">pruts-agenda:0dd5bb30195c37fb2a9455dbf8740b55dc6740c5fe8ccd03389855c04fc6bcb6</guid>
+      <pubDate>Wed, 27 Jan 2027 18:00:00 GMT</pubDate>
+      <description>27 Jan 2027, 19:00 - Joe's Garage Pretoriusstraat 43  Amsterdam Pays-Bas - Radar - Do you work in a tech-adjacent role or field or are otherwise interested in tech from a worker's perspective? Join us at 19:00 on 27 January at Joe's Garage for an informal gathering. If you have any topics you want to discuss or share about your workplace, the industry in gen...</description>
     </item>
     <item>
       <title>Hackerspace Social Evening</title>
@@ -172,6 +172,13 @@
       <guid isPermaLink="false">pruts-agenda:2bb82719f21f9b57de006ab703f4613135336bace5f0b576f3563d5563e43edf</guid>
       <pubDate>Wed, 24 Mar 2027 18:30:00 GMT</pubDate>
       <description>24 Mar 2027, 19:30 - Technologia Incognita Louwesweg 1 Amsterdam Netherlands - Radar - Weekly social evening, every Wednesday from 19:30 till late, open to everyone! Non-members welcome, guests welcome, expats welcome, visiting hackers welcome, refugees welcome! Our phone number is listed at the front door. Give it a call, wait through the automated message, and...</description>
+    </item>
+    <item>
+      <title>Hackerspace Social Evening</title>
+      <link>https://radar.squat.net/en/event/amsterdam/technologia-incognita/2027-03-31/hackerspace-social-evening</link>
+      <guid isPermaLink="false">pruts-agenda:5d088346f1184b6aacb202ef07e9b182e3f95416b7df6ced1ee3b9fa262e8b96</guid>
+      <pubDate>Wed, 31 Mar 2027 17:30:00 GMT</pubDate>
+      <description>31 Mar 2027, 19:30 - Technologia Incognita Louwesweg 1 Amsterdam Netherlands - Radar - Weekly social evening, every Wednesday from 19:30 till late, open to everyone! Non-members welcome, guests welcome, expats welcome, visiting hackers welcome, refugees welcome! Our phone number is listed at the front door. Give it a call, wait through the automated message, and...</description>
     </item>
     <item>
       <title>FAB27 Oulu</title>
