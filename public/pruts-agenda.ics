@@ -13,7 +13,7 @@ X-PRUTS-UUID:26af8259-c8dc-428a-bc8e-535f2090bdf8
 X-PRUTS-RADAR-ID:606642
 X-PRUTS-OCCURRENCE-ID:26af8259-c8dc-428a-bc8e-535f2090bdf8:2027-01-04T19:00
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Anarchist Repair Cafe & end of 10
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -35,6 +35,43 @@ URL:https://radar.squat.net/en/event/amsterdam/lag/2027-01-04/anarchist-rep
  air-cafe-end-10
 END:VEVENT
 BEGIN:VEVENT
+UID:245cf7c5c3accd61970cf97457a90320235f470ed8db36a9c84ee3a9c51c6743@pruts-
+ agenda.local
+X-PRUTS-SOURCE:radar
+X-PRUTS-UUID:2547fa15-b14c-4262-9dc6-e2221357d5fb
+X-PRUTS-RADAR-ID:609560
+X-PRUTS-OCCURRENCE-ID:2547fa15-b14c-4262-9dc6-e2221357d5fb:2027-01-05T13:00
+ :00+01:00
+DTSTAMP:20270102T041056Z
+SUMMARY:ABC Community Bike Repair
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270105T120000Z
+DTEND:20270105T170000Z
+DESCRIPTION:Is your bike making a weird noise? Do you just need a 15mm wren
+ ch to tighten the wheels? Or do you want to pimp your ride? ABC is hosting
+  a community bike repair session at the Vrankrijk on the 1st and 3rd Tuesd
+ ays of the month from 13:00-18:00. This event is hosted by the ABC\, the A
+ narchist Bike Collective. We want to truly build bike sharing. With the gr
+ owing repression on activist and demonstrators it is crucial we build comm
+ unity resources and practice non-violent provocation. Inspired by Provo's
+  white bikes we have been fixing and distributing bikes with combination l
+ ocks throughout Amsterdam. So if you want to fix your bike\, or have ideas
+  on how to source\, maintain and utilise true bike sharing come by for a t
+ ea. Anarchist Bike Collective is looking for more ppl who know something a
+ bout bikes to help guide folks during our events. We are a small non-hiera
+ rchical group of anarchists who are right now focused on our bike repair c
+ afe but with more people and time we can bring back our bike-sharing! We a
+ re looking for ppl who can help others repair their bikes\, and provide so
+ me guidance for those with less experience. If you know someone or are som
+ eone who would be interested\, please come to our next ABC event on Tues N
+ ov 4 from 13:00-18:00 at the Vrankrijk. Or email us at Abikecollective@pro
+ tonmail.com ⁩
+LOCATION:Vrankrijk Spuistraat 216  Amsterdam Pays-Bas
+URL:https://radar.squat.net/en/event/amsterdam/vrankrijk/2027-01-05/abc-com
+ munity-bike-repair
+END:VEVENT
+BEGIN:VEVENT
 UID:080db946ee8138aa81c2b1aabc5510a78fe9808600d89b04be09abf0e7d68fc8@pruts-
  agenda.local
 X-PRUTS-SOURCE:radar
@@ -42,7 +79,7 @@ X-PRUTS-UUID:76425267-89cf-46a4-9d46-ff14b73cee70
 X-PRUTS-RADAR-ID:589347
 X-PRUTS-OCCURRENCE-ID:76425267-89cf-46a4-9d46-ff14b73cee70:2027-01-06T19:30
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -66,7 +103,7 @@ X-PRUTS-UUID:waag:1e23c37a-7e22-4322-8a48-6cff95556a36
 X-PRUTS-RADAR-ID:waag:1e23c37a-7e22-4322-8a48-6cff95556a36
 X-PRUTS-OCCURRENCE-ID:waag:1e23c37a-7e22-4322-8a48-6cff95556a36:2027-01-07T
  18:30:00+00:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Algodance
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -84,7 +121,7 @@ X-PRUTS-UUID:dc01b871-8c05-4ee5-8d3a-4aae2f2c25e9
 X-PRUTS-RADAR-ID:589348
 X-PRUTS-OCCURRENCE-ID:dc01b871-8c05-4ee5-8d3a-4aae2f2c25e9:2027-01-13T19:30
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -108,7 +145,7 @@ X-PRUTS-UUID:475ae464-11e8-4814-bb3c-30ca57ba27dd
 X-PRUTS-RADAR-ID:577380
 X-PRUTS-OCCURRENCE-ID:475ae464-11e8-4814-bb3c-30ca57ba27dd:2027-01-14T20:00
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -122,6 +159,43 @@ URL:https://radar.squat.net/en/event/amsterdam/chaos-amsterdam/2027-01-14/c
 CATEGORIES:bar/cafe\,discussion/presentation\,meeting\,ccc
 END:VEVENT
 BEGIN:VEVENT
+UID:eef109121428b3bd52c9e841cfe1185de5e34f26608f50fd8480b3a9f594d1fa@pruts-
+ agenda.local
+X-PRUTS-SOURCE:radar
+X-PRUTS-UUID:48c9674f-b3e9-4068-9c23-15c3974b39ba
+X-PRUTS-RADAR-ID:609564
+X-PRUTS-OCCURRENCE-ID:48c9674f-b3e9-4068-9c23-15c3974b39ba:2027-01-19T13:00
+ :00+01:00
+DTSTAMP:20270102T041056Z
+SUMMARY:ABC Community Bike Repair
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270119T120000Z
+DTEND:20270119T170000Z
+DESCRIPTION:Is your bike making a weird noise? Do you just need a 15mm wren
+ ch to tighten the wheels? Or do you want to pimp your ride? ABC is hosting
+  a community bike repair session at the Vrankrijk on the 1st and 3rd Tuesd
+ ays of the month from 13:00-18:00. This event is hosted by the ABC\, the A
+ narchist Bike Collective. We want to truly build bike sharing. With the gr
+ owing repression on activist and demonstrators it is crucial we build comm
+ unity resources and practice non-violent provocation. Inspired by Provo's
+  white bikes we have been fixing and distributing bikes with combination l
+ ocks throughout Amsterdam. So if you want to fix your bike\, or have ideas
+  on how to source\, maintain and utilise true bike sharing come by for a t
+ ea. Anarchist Bike Collective is looking for more ppl who know something a
+ bout bikes to help guide folks during our events. We are a small non-hiera
+ rchical group of anarchists who are right now focused on our bike repair c
+ afe but with more people and time we can bring back our bike-sharing! We a
+ re looking for ppl who can help others repair their bikes\, and provide so
+ me guidance for those with less experience. If you know someone or are som
+ eone who would be interested\, please come to our next ABC event on Tues N
+ ov 4 from 13:00-18:00 at the Vrankrijk. Or email us at Abikecollective@pro
+ tonmail.com ⁩
+LOCATION:Vrankrijk Spuistraat 216  Amsterdam Pays-Bas
+URL:https://radar.squat.net/en/event/amsterdam/vrankrijk/2027-01-19/abc-com
+ munity-bike-repair
+END:VEVENT
+BEGIN:VEVENT
 UID:119b58631e38dd6eef62d00d3228c41f7c60fbfed53937a2ea32e6b74c4c49df@pruts-
  agenda.local
 X-PRUTS-SOURCE:radar
@@ -129,7 +203,7 @@ X-PRUTS-UUID:69ca7234-3296-4c6c-926c-b87b01815e92
 X-PRUTS-RADAR-ID:589349
 X-PRUTS-OCCURRENCE-ID:69ca7234-3296-4c6c-926c-b87b01815e92:2027-01-20T19:30
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -153,7 +227,7 @@ X-PRUTS-UUID:waag:773228c9-4c57-4b4e-85d5-f685a3e97aa0
 X-PRUTS-RADAR-ID:waag:773228c9-4c57-4b4e-85d5-f685a3e97aa0
 X-PRUTS-OCCURRENCE-ID:waag:773228c9-4c57-4b4e-85d5-f685a3e97aa0:2027-01-21T
  16:00:00+00:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Open Socials Meetup: art and culture without big tech
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -175,7 +249,7 @@ X-PRUTS-UUID:29982800-9594-419d-9d07-4991e2f84a2c
 X-PRUTS-RADAR-ID:609447
 X-PRUTS-OCCURRENCE-ID:29982800-9594-419d-9d07-4991e2f84a2c:2027-01-27T19:00
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Tech Workers Coalition Public Gathering
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -204,7 +278,7 @@ X-PRUTS-UUID:7804c1d9-0d0a-4136-997c-8ddf93f70752
 X-PRUTS-RADAR-ID:589350
 X-PRUTS-OCCURRENCE-ID:7804c1d9-0d0a-4136-997c-8ddf93f70752:2027-01-27T19:30
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -228,7 +302,7 @@ X-PRUTS-UUID:d82b2b7a-34b1-4896-8c39-032569573cde
 X-PRUTS-RADAR-ID:577381
 X-PRUTS-OCCURRENCE-ID:d82b2b7a-34b1-4896-8c39-032569573cde:2027-01-28T20:00
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -249,7 +323,7 @@ X-PRUTS-UUID:05b0518d-507f-464b-bdd8-5b4d487ebcdd
 X-PRUTS-RADAR-ID:606750
 X-PRUTS-OCCURRENCE-ID:05b0518d-507f-464b-bdd8-5b4d487ebcdd:2027-02-01T19:00
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Anarchist Repair Cafe & end of 10
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -271,6 +345,43 @@ URL:https://radar.squat.net/en/event/amsterdam/lag/2027-02-01/anarchist-rep
  air-cafe-end-10
 END:VEVENT
 BEGIN:VEVENT
+UID:adb259325c9809635a715c18612b92dd27590bed628123c9940b52320b843fa4@pruts-
+ agenda.local
+X-PRUTS-SOURCE:radar
+X-PRUTS-UUID:3b64a600-6122-45b9-a71d-529dc7b27628
+X-PRUTS-RADAR-ID:609567
+X-PRUTS-OCCURRENCE-ID:3b64a600-6122-45b9-a71d-529dc7b27628:2027-02-02T13:00
+ :00+01:00
+DTSTAMP:20270102T041056Z
+SUMMARY:ABC Community Bike Repair
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270202T120000Z
+DTEND:20270202T170000Z
+DESCRIPTION:Is your bike making a weird noise? Do you just need a 15mm wren
+ ch to tighten the wheels? Or do you want to pimp your ride? ABC is hosting
+  a community bike repair session at the Vrankrijk on the 1st and 3rd Tuesd
+ ays of the month from 13:00-18:00. This event is hosted by the ABC\, the A
+ narchist Bike Collective. We want to truly build bike sharing. With the gr
+ owing repression on activist and demonstrators it is crucial we build comm
+ unity resources and practice non-violent provocation. Inspired by Provo's
+  white bikes we have been fixing and distributing bikes with combination l
+ ocks throughout Amsterdam. So if you want to fix your bike\, or have ideas
+  on how to source\, maintain and utilise true bike sharing come by for a t
+ ea. Anarchist Bike Collective is looking for more ppl who know something a
+ bout bikes to help guide folks during our events. We are a small non-hiera
+ rchical group of anarchists who are right now focused on our bike repair c
+ afe but with more people and time we can bring back our bike-sharing! We a
+ re looking for ppl who can help others repair their bikes\, and provide so
+ me guidance for those with less experience. If you know someone or are som
+ eone who would be interested\, please come to our next ABC event on Tues N
+ ov 4 from 13:00-18:00 at the Vrankrijk. Or email us at Abikecollective@pro
+ tonmail.com ⁩
+LOCATION:Vrankrijk Spuistraat 216  Amsterdam Pays-Bas
+URL:https://radar.squat.net/en/event/amsterdam/vrankrijk/2027-02-02/abc-com
+ munity-bike-repair
+END:VEVENT
+BEGIN:VEVENT
 UID:c51964592d2524228beed590f8ca166e861a068f1f605e3ad054f58ecbb13eb6@pruts-
  agenda.local
 X-PRUTS-SOURCE:radar
@@ -278,7 +389,7 @@ X-PRUTS-UUID:ddcacb40-33a5-4711-a614-1b528794b4e6
 X-PRUTS-RADAR-ID:589351
 X-PRUTS-OCCURRENCE-ID:ddcacb40-33a5-4711-a614-1b528794b4e6:2027-02-03T19:30
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -302,7 +413,7 @@ X-PRUTS-UUID:waag:6269c064-37e7-425e-8d24-64d6ffc7ddbf
 X-PRUTS-RADAR-ID:waag:6269c064-37e7-425e-8d24-64d6ffc7ddbf
 X-PRUTS-OCCURRENCE-ID:waag:6269c064-37e7-425e-8d24-64d6ffc7ddbf:2027-02-04T
  18:30:00+00:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:I’ve got you under my skin
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -322,7 +433,7 @@ X-PRUTS-UUID:0a61e485-14a7-472b-a515-1b520c31681e
 X-PRUTS-RADAR-ID:589352
 X-PRUTS-OCCURRENCE-ID:0a61e485-14a7-472b-a515-1b520c31681e:2027-02-10T19:30
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -346,7 +457,7 @@ X-PRUTS-UUID:9932f060-4274-4833-9aa0-5251eefecf50
 X-PRUTS-RADAR-ID:577382
 X-PRUTS-OCCURRENCE-ID:9932f060-4274-4833-9aa0-5251eefecf50:2027-02-11T20:00
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -360,6 +471,43 @@ URL:https://radar.squat.net/en/event/amsterdam/chaos-amsterdam/2027-02-11/c
 CATEGORIES:bar/cafe\,discussion/presentation\,meeting\,ccc
 END:VEVENT
 BEGIN:VEVENT
+UID:830ed3172fa6403164a4ab98c8f940c694ffe1d555fb700d4d9507798b5ece01@pruts-
+ agenda.local
+X-PRUTS-SOURCE:radar
+X-PRUTS-UUID:077d51bc-6b17-4908-b4f3-4ececd03850c
+X-PRUTS-RADAR-ID:609570
+X-PRUTS-OCCURRENCE-ID:077d51bc-6b17-4908-b4f3-4ececd03850c:2027-02-16T13:00
+ :00+01:00
+DTSTAMP:20270102T041056Z
+SUMMARY:ABC Community Bike Repair
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270216T120000Z
+DTEND:20270216T170000Z
+DESCRIPTION:Is your bike making a weird noise? Do you just need a 15mm wren
+ ch to tighten the wheels? Or do you want to pimp your ride? ABC is hosting
+  a community bike repair session at the Vrankrijk on the 1st and 3rd Tuesd
+ ays of the month from 13:00-18:00. This event is hosted by the ABC\, the A
+ narchist Bike Collective. We want to truly build bike sharing. With the gr
+ owing repression on activist and demonstrators it is crucial we build comm
+ unity resources and practice non-violent provocation. Inspired by Provo's
+  white bikes we have been fixing and distributing bikes with combination l
+ ocks throughout Amsterdam. So if you want to fix your bike\, or have ideas
+  on how to source\, maintain and utilise true bike sharing come by for a t
+ ea. Anarchist Bike Collective is looking for more ppl who know something a
+ bout bikes to help guide folks during our events. We are a small non-hiera
+ rchical group of anarchists who are right now focused on our bike repair c
+ afe but with more people and time we can bring back our bike-sharing! We a
+ re looking for ppl who can help others repair their bikes\, and provide so
+ me guidance for those with less experience. If you know someone or are som
+ eone who would be interested\, please come to our next ABC event on Tues N
+ ov 4 from 13:00-18:00 at the Vrankrijk. Or email us at Abikecollective@pro
+ tonmail.com ⁩
+LOCATION:Vrankrijk Spuistraat 216  Amsterdam Pays-Bas
+URL:https://radar.squat.net/en/event/amsterdam/vrankrijk/2027-02-16/abc-com
+ munity-bike-repair
+END:VEVENT
+BEGIN:VEVENT
 UID:a34525f3142e39457e3ea899f7054f9c08536eac3b25004f5023fda1a1d07b52@pruts-
  agenda.local
 X-PRUTS-SOURCE:radar
@@ -367,7 +515,7 @@ X-PRUTS-UUID:2c530f6b-c0e2-4e71-8c79-2644f5b6f6ba
 X-PRUTS-RADAR-ID:589353
 X-PRUTS-OCCURRENCE-ID:2c530f6b-c0e2-4e71-8c79-2644f5b6f6ba:2027-02-17T19:30
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -391,7 +539,7 @@ X-PRUTS-UUID:31252d9b-88de-4e6e-93f3-57361e579b4d
 X-PRUTS-RADAR-ID:589354
 X-PRUTS-OCCURRENCE-ID:31252d9b-88de-4e6e-93f3-57361e579b4d:2027-02-24T19:30
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -415,7 +563,7 @@ X-PRUTS-UUID:1d6fb487-fca6-4c50-9d2e-0a53647d3806
 X-PRUTS-RADAR-ID:577383
 X-PRUTS-OCCURRENCE-ID:1d6fb487-fca6-4c50-9d2e-0a53647d3806:2027-02-25T20:00
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -436,7 +584,7 @@ X-PRUTS-UUID:9fc2df70-d888-48ad-8834-fc60fdbc908b
 X-PRUTS-RADAR-ID:606751
 X-PRUTS-OCCURRENCE-ID:9fc2df70-d888-48ad-8834-fc60fdbc908b:2027-03-01T19:00
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Anarchist Repair Cafe & end of 10
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -458,6 +606,43 @@ URL:https://radar.squat.net/en/event/amsterdam/lag/2027-03-01/anarchist-rep
  air-cafe-end-10
 END:VEVENT
 BEGIN:VEVENT
+UID:c54913f12e07b9dd97660f832b6d92b588e6fd4b426aebdbf90642484fc56e62@pruts-
+ agenda.local
+X-PRUTS-SOURCE:radar
+X-PRUTS-UUID:7c6a0a8f-4dff-47fb-8b9b-1dd0f1865793
+X-PRUTS-RADAR-ID:609572
+X-PRUTS-OCCURRENCE-ID:7c6a0a8f-4dff-47fb-8b9b-1dd0f1865793:2027-03-02T13:00
+ :00+01:00
+DTSTAMP:20270102T041056Z
+SUMMARY:ABC Community Bike Repair
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270302T120000Z
+DTEND:20270302T170000Z
+DESCRIPTION:Is your bike making a weird noise? Do you just need a 15mm wren
+ ch to tighten the wheels? Or do you want to pimp your ride? ABC is hosting
+  a community bike repair session at the Vrankrijk on the 1st and 3rd Tuesd
+ ays of the month from 13:00-18:00. This event is hosted by the ABC\, the A
+ narchist Bike Collective. We want to truly build bike sharing. With the gr
+ owing repression on activist and demonstrators it is crucial we build comm
+ unity resources and practice non-violent provocation. Inspired by Provo's
+  white bikes we have been fixing and distributing bikes with combination l
+ ocks throughout Amsterdam. So if you want to fix your bike\, or have ideas
+  on how to source\, maintain and utilise true bike sharing come by for a t
+ ea. Anarchist Bike Collective is looking for more ppl who know something a
+ bout bikes to help guide folks during our events. We are a small non-hiera
+ rchical group of anarchists who are right now focused on our bike repair c
+ afe but with more people and time we can bring back our bike-sharing! We a
+ re looking for ppl who can help others repair their bikes\, and provide so
+ me guidance for those with less experience. If you know someone or are som
+ eone who would be interested\, please come to our next ABC event on Tues N
+ ov 4 from 13:00-18:00 at the Vrankrijk. Or email us at Abikecollective@pro
+ tonmail.com ⁩
+LOCATION:Vrankrijk Spuistraat 216  Amsterdam Pays-Bas
+URL:https://radar.squat.net/en/event/amsterdam/vrankrijk/2027-03-02/abc-com
+ munity-bike-repair
+END:VEVENT
+BEGIN:VEVENT
 UID:f5a037343aa5b1ee36148196bd51f9f416bbc2480bca31f0a6eacd4523f80884@pruts-
  agenda.local
 X-PRUTS-SOURCE:radar
@@ -465,7 +650,7 @@ X-PRUTS-UUID:5a0b864c-a5f2-4655-9112-ae6c5a1e33b6
 X-PRUTS-RADAR-ID:589355
 X-PRUTS-OCCURRENCE-ID:5a0b864c-a5f2-4655-9112-ae6c5a1e33b6:2027-03-03T19:30
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -489,7 +674,7 @@ X-PRUTS-UUID:997ee240-5b2a-4caf-be54-3013667ddb09
 X-PRUTS-RADAR-ID:589356
 X-PRUTS-OCCURRENCE-ID:997ee240-5b2a-4caf-be54-3013667ddb09:2027-03-10T19:30
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -513,7 +698,7 @@ X-PRUTS-UUID:4552f7cb-a201-4883-97e8-d0e6d71143f4
 X-PRUTS-RADAR-ID:577384
 X-PRUTS-OCCURRENCE-ID:4552f7cb-a201-4883-97e8-d0e6d71143f4:2027-03-11T20:00
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Chaos Amsterdam
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -527,6 +712,43 @@ URL:https://radar.squat.net/en/event/amsterdam/chaos-amsterdam/2027-03-11/c
 CATEGORIES:bar/cafe\,discussion/presentation\,meeting\,ccc
 END:VEVENT
 BEGIN:VEVENT
+UID:3ded132dd2254fd83374dedd3ecb7845173847c313a91b468a07f31e38bf08c4@pruts-
+ agenda.local
+X-PRUTS-SOURCE:radar
+X-PRUTS-UUID:0dea74f7-d8e7-4bd3-b183-796779b0b1ed
+X-PRUTS-RADAR-ID:609575
+X-PRUTS-OCCURRENCE-ID:0dea74f7-d8e7-4bd3-b183-796779b0b1ed:2027-03-16T13:00
+ :00+01:00
+DTSTAMP:20270102T041056Z
+SUMMARY:ABC Community Bike Repair
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270316T120000Z
+DTEND:20270316T170000Z
+DESCRIPTION:Is your bike making a weird noise? Do you just need a 15mm wren
+ ch to tighten the wheels? Or do you want to pimp your ride? ABC is hosting
+  a community bike repair session at the Vrankrijk on the 1st and 3rd Tuesd
+ ays of the month from 13:00-18:00. This event is hosted by the ABC\, the A
+ narchist Bike Collective. We want to truly build bike sharing. With the gr
+ owing repression on activist and demonstrators it is crucial we build comm
+ unity resources and practice non-violent provocation. Inspired by Provo's
+  white bikes we have been fixing and distributing bikes with combination l
+ ocks throughout Amsterdam. So if you want to fix your bike\, or have ideas
+  on how to source\, maintain and utilise true bike sharing come by for a t
+ ea. Anarchist Bike Collective is looking for more ppl who know something a
+ bout bikes to help guide folks during our events. We are a small non-hiera
+ rchical group of anarchists who are right now focused on our bike repair c
+ afe but with more people and time we can bring back our bike-sharing! We a
+ re looking for ppl who can help others repair their bikes\, and provide so
+ me guidance for those with less experience. If you know someone or are som
+ eone who would be interested\, please come to our next ABC event on Tues N
+ ov 4 from 13:00-18:00 at the Vrankrijk. Or email us at Abikecollective@pro
+ tonmail.com ⁩
+LOCATION:Vrankrijk Spuistraat 216  Amsterdam Pays-Bas
+URL:https://radar.squat.net/en/event/amsterdam/vrankrijk/2027-03-16/abc-com
+ munity-bike-repair
+END:VEVENT
+BEGIN:VEVENT
 UID:2ab4ab98faaa64081b8f2dbb623820d712d9347cc8be6e7a8dd7d4f94bb77970@pruts-
  agenda.local
 X-PRUTS-SOURCE:radar
@@ -534,7 +756,7 @@ X-PRUTS-UUID:86bd467d-cb1e-4d5e-b917-00b19f3e3d9a
 X-PRUTS-RADAR-ID:589357
 X-PRUTS-OCCURRENCE-ID:86bd467d-cb1e-4d5e-b917-00b19f3e3d9a:2027-03-17T19:30
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -558,7 +780,7 @@ X-PRUTS-UUID:02049fac-fa27-4d40-9e43-dd2495b6b7c0
 X-PRUTS-RADAR-ID:589358
 X-PRUTS-OCCURRENCE-ID:02049fac-fa27-4d40-9e43-dd2495b6b7c0:2027-03-24T19:30
  :00+01:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -582,7 +804,7 @@ X-PRUTS-UUID:c23f01e3-9043-4407-a5bf-1604546cc54e
 X-PRUTS-RADAR-ID:589359
 X-PRUTS-OCCURRENCE-ID:c23f01e3-9043-4407-a5bf-1604546cc54e:2027-03-31T19:30
  :00+02:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:Hackerspace Social Evening
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -605,7 +827,7 @@ X-PRUTS-SOURCE:
 X-PRUTS-UUID:manual:fab27-oulu-2027
 X-PRUTS-RADAR-ID:fab27-oulu-2027
 X-PRUTS-OCCURRENCE-ID:manual:fab27-oulu-2027:2027-08-01T00:00:00+02:00
-DTSTAMP:20270101T044455Z
+DTSTAMP:20270102T041056Z
 SUMMARY:FAB27 Oulu
 STATUS:CONFIRMED
 TRANSP:OPAQUE

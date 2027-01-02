@@ -1,5 +1,18 @@
 # Pruts Agenda Sync Digest
 
+## 2027-01-02 05:10 CET
+
+6 new, 0 updated, 0 outdated, 0 deleted.
+
+### New events
+
+- **ABC Community Bike Repair** - Tue 05 Jan 2027, 13:00 - Vrankrijk Spuistraat 216  Amsterdam Pays-Bas - https://radar.squat.net/en/event/amsterdam/vrankrijk/2027-01-05/abc-community-bike-repair
+- **ABC Community Bike Repair** - Tue 19 Jan 2027, 13:00 - Vrankrijk Spuistraat 216  Amsterdam Pays-Bas - https://radar.squat.net/en/event/amsterdam/vrankrijk/2027-01-19/abc-community-bike-repair
+- **ABC Community Bike Repair** - Tue 02 Feb 2027, 13:00 - Vrankrijk Spuistraat 216  Amsterdam Pays-Bas - https://radar.squat.net/en/event/amsterdam/vrankrijk/2027-02-02/abc-community-bike-repair
+- **ABC Community Bike Repair** - Tue 16 Feb 2027, 13:00 - Vrankrijk Spuistraat 216  Amsterdam Pays-Bas - https://radar.squat.net/en/event/amsterdam/vrankrijk/2027-02-16/abc-community-bike-repair
+- **ABC Community Bike Repair** - Tue 02 Mar 2027, 13:00 - Vrankrijk Spuistraat 216  Amsterdam Pays-Bas - https://radar.squat.net/en/event/amsterdam/vrankrijk/2027-03-02/abc-community-bike-repair
+- **ABC Community Bike Repair** - Tue 16 Mar 2027, 13:00 - Vrankrijk Spuistraat 216  Amsterdam Pays-Bas - https://radar.squat.net/en/event/amsterdam/vrankrijk/2027-03-16/abc-community-bike-repair
+
 ## 2027-01-01 05:44 CET
 
 2 new, 0 updated, 1 outdated, 0 deleted.
